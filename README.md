@@ -1,16 +1,14 @@
-## Hi there 👋
+## Kevin Rouff
 
-<!--
-**kmrouff/kmrouff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I spent over six years co-running ThusThat, an applied materials R&D and design practice, working with
+mining, heavy industry, architects, manufacturing and the cultural sectors. We were mainly known for our work 
+turning industrial waste into usable materials.
 
-Here are some ideas to get you started:
+These days I'm building small tools and ideas for myself, mostly with Claude Code and Cursor. Nothing here is a
+product; they're just thoughts and practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **remy** — a hands-free voice assistant for cooking and shopping
+- **reading_tool** — AI assisted annotation for books, to let you store your fav ideas.
+- **mu** — a minimal presence app, to let people know you thought of them
+
+thusthat.com · kevinrouff.com
